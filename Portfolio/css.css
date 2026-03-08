@@ -1,0 +1,247 @@
+html, body{
+    height : 100%;
+    font-family: Arial;
+
+}
+.container_informations{
+    width: 80%;
+    margin: 2px auto;
+    padding: 30px;
+}
+
+.button-interet{
+    margin: 10px 60px;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px #001f3f;
+    background-color: #084078;
+    color: white;
+    border: 5px solid black;
+    padding: 15px 40px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Times New Roman'}
+
+.containerinteret{
+    width: 70%;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+}
+
+.top{
+    background-color: grey;
+    color: white;
+    padding: 15px 40px;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Arial'
+}
+
+.containerleftright{
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+    margin: 5px auto;
+}
+
+.left, .right{
+    width: 60%;
+    padding: 5px;
+}
+
+.main{
+    display: flex;
+    flex: 1;
+    width: 70%;
+    margin: 20px auto; 
+}
+
+.content{
+    width:80%;
+    padding: 20px;
+}
+
+.sectionsleft{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sectionleft{
+    background-color: grey;
+    width: 230px;
+    padding: 10px;
+    margin: 10px;
+}
+
+
+.button-style{
+    display: block;
+    margin: 4px 2px;
+    cursor: pointer;
+    background-color:rgb(127, 209, 245);
+    color: black;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+body.page1 {
+    background-color: #001f3f;
+    color: white;
+    padding: 0;
+    margin: 0;
+    font-family: Arial;
+}
+
+.top-page1{
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Arial'
+}
+
+.left-page1{
+    align-items: center;
+    padding: 20px;
+    text-align: left;
+    font-weight: bold;
+    font-family: 'Calibri';
+}
+
+.photo-section{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.photo-container{
+    width: 300px;
+    height: 220px;
+}
+
+.photo-container img {
+    width: 100%;
+    height: 100%;
+}
+.photo-container .titre {
+    background: black;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    opacity: 0;
+    font-size: 16px;
+}
+.photo-container:hover .titre{
+    opacity: 1;
+}
+
+.description-section {
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: navy;
+    font-family: 'Calibri';
+}
+
+.lang{
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    margin-top: 10px;
+    font-family: 'Calibri';
+    gap : 80px;
+
+}
+.top-page{
+    align-items: center;
+    padding: 20px;
+    background-color:#001f3f;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Arial';
+    color: white ;
+
+}
+
+.parcours{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-family: 'Calibri';
+    gap : 0px;
+}
+.left-page{
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Arial';
+    font-family: #001f3f;
+
+}
+body.page{
+    background-color: white;
+    color: #001f3f;
+    padding: 0;
+    margin: 0;
+    font-family: Arial;
+}
+
+.right{
+    justify-content: right;
+    padding: 20px;
+    text-align: right ;
+    font-weight: bold;
+    font-family: 'Arial';
+}
+
+.bottom{
+    justify-content: bottom;
+    padding: 20px;
+    text-align: bottom;
+    font-weight: bold;
+    font-family: 'Arial';
+
+
+}
+.insta-footer {
+  position: fixed;
+  bottom: 10px;
+  left: 0%;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+}
+
+.insta-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: black;
+  font-family: Arial;
+}
+
+.insta-logo {
+  width: 18px;
+  margin-right: 6px;
+}
